@@ -237,17 +237,3 @@ def plot_results(results):
     plt.show()
 
 plot_results(results)
-
-
-
-[build-system]
-requires = ["setuptools>=42", "wheel"]
-build-backend = "setuptools.build_meta"
-
-[project]
-name = "give-the-package-name-here" # e.g., `sparseforge`  
-version = "give-a-version-number-here" # e.g., `0.1.0`
-description = "what-does-your-package-do?" # e.g., `A package for comparing performance of sparse and dense matrix operations.`
-authors = [
-    { name = "<Your Name>", email = "<Your Email>" }
-]
